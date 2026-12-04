@@ -1,4 +1,4 @@
-# Nguồn dữ liệu LUPVEX V1.2.0
+# Nguồn dữ liệu LUPVEX V1.3.0
 
 Không dùng dữ liệu giả, seed hay câu trả lời AI làm danh mục. Các lớp có nguồn và mốc khác nhau, không được suy diễn thành dữ liệu pháp lý mới nhất.
 
@@ -57,3 +57,6 @@ SHA-256 tệp danh mục và GeoJSON gốc ở public/data/provenance.json; lưu
 
 ## Hồ sơ quy hoạch V1.2.0
 Xem [PLANNING-SOURCES.md](PLANNING-SOURCES.md) cho toàn bộ 14 văn bản, nguồn Công báo, 16 PDF đã kiểm tra và giới hạn độ phủ 5/34 địa phương. Bộ dữ liệu hành chính và ranh OCHA của V1.1.0 giữ nguyên; không được dùng làm lớp quy hoạch.
+
+## Registry GIS V1.3.0
+Xem [GIS-SOURCES.md](GIS-SOURCES.md): bộ quản lý lớp đã có, 0 lớp quy hoạch được tích hợp. Lớp OCHA và lớp làm nổi lựa chọn dùng cùng dataset ranh, không phải hai nguồn độc lập. Bản đồ nền OSM và toàn bộ bộ dữ liệu V1.2.0 giữ nguyên.

@@ -1,5 +1,15 @@
 # Changelog
 
+## V1.3.0 — Multi-Layer Planning GIS — 2026-12-04
+- Thêm bảng quản lý lớp desktop/mobile và chú giải trên bản đồ; bật/tắt, opacity 0–100%, đổi thứ tự lớp phủ, metadata và đến phạm vi.
+- Tách ranh toàn quốc và làm nổi địa phương thành hai lớp điều khiển độc lập. Giữ vùng đo/marker phía trên lớp phủ.
+- Lưu opacity/thứ tự/nền/ranh theo thiết bị, khôi phục mặc định; giữ giá trị 0%, xử lý dữ liệu localStorage hỏng.
+- Tải ranh dùng chung, không nhân bản layer sau mỗi lần bật; chống tải muộn bật lại sau thao tác tắt; ghi công theo trạng thái layer.
+- Khảo sát metadata/WMS Chính phủ TP.HCM: registry ghi restricted, 0 lớp quy hoạch tích hợp; không gọi GetMap hay tạo chú giải giả.
+- Có adapter WMS 1.1.1 EPSG:3857 với cổng kiểm tra metadata/quyền dùng/extent; chưa nghiệm thu adapter bằng dịch vụ được cấp quyền.
+- Thêm 9 kiểm tra layer; tổng 30 kiểm tra logic/data. Giữ nguyên dataset hành chính và 14 hồ sơ V1.2.0.
+- Không dependency, ENV hoặc migration mới. Không push/deploy.
+
 ## V1.2.0 — Official Planning Integration — 2026-12-04
 - Thêm không gian hồ sơ quy hoạch, 14 văn bản chính thống, bộ lọc, phân trang, chi tiết và PDF gốc.
 - Tra cứu 5/34 địa phương; giữ phạm vi văn bản cũ, công bố phần chưa tích hợp và 0 lớp GIS quy hoạch.

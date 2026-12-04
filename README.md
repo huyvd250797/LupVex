@@ -1,9 +1,11 @@
-# LUPVEX V1.2.0 — Official Planning Integration
+# LUPVEX V1.3.0 — Multi-Layer Planning GIS
 
 LUPVEX là tên chính thức được Boss chốt ngày 04/12/2026, viết tắt từ **Land Use Planning & Valuation EXplorer**: khám phá quy hoạch sử dụng đất và định giá. Đây là định hướng dài hạn; V1.0.0 mới triển khai bản đồ nền, tìm kiếm và đo đạc. Dự án độc lập với VietWards.
 Bản V1.1.0 bổ sung danh mục hành chính cũ/mới và ranh giới cấp tỉnh có nguồn, giữ bản đồ, GPS, đo đạc và xuất GeoJSON của V1.0.0.
 
 Bản V1.2.0 thêm không gian **Hồ sơ quy hoạch**: 14 hồ sơ gốc Chính phủ, nhóm tra cứu 5/34 địa phương; chưa có lớp GIS quy hoạch. Xem PLANNING-SOURCES.md để đối chiếu từng hồ sơ.
+
+Bản V1.3.0 bổ sung quản lý lớp, opacity, thứ tự lớp phủ và chú giải. **Có 0 lớp GIS quy hoạch tích hợp**: nguồn khảo sát TP.HCM chưa đủ căn cứ quyền sử dụng và kỹ thuật để nhúng. Xem GIS-SOURCES.md.
 
 ## 1. Chức năng
 - Bản đồ Leaflet/OpenStreetMap: kéo, zoom, thước tỷ lệ, về góc nhìn Việt Nam, toàn màn hình nếu trình duyệt hỗ trợ.
@@ -18,7 +20,7 @@ Bản V1.2.0 thêm không gian **Hồ sơ quy hoạch**: 14 hồ sơ gốc Chín
 
 ## 2. Công nghệ & môi trường
 Vite 8.4.1, JavaScript ES modules, Leaflet 1.9.4, Turf 7.5.1; Node >=22.12.0, khuyến nghị Node 24 LTS. Phiên bản cài thực tế được khóa trong package-lock.json.
-Không cần Supabase, tài khoản hay database cho V1.2.0. Không có SQL migration.
+Không cần Supabase, tài khoản hay database cho V1.3.0. Không có SQL migration.
 Cần Internet để tải bản đồ/tìm địa điểm. Không có tính năng tải bản đồ offline.
 
 ## 3. Chạy local
@@ -69,7 +71,7 @@ Tạo repository trống trong tài khoản của Boss, thay URL đích thật:
 ```bash
 git init
 git add .
-git commit -m "LUPVEX V1.2.0 Official Planning Integration"
+git commit -m "LUPVEX V1.3.0 Multi-Layer Planning GIS"
 git branch -M main
 git remote add origin https://github.com/YOUR_ACCOUNT/YOUR_REPOSITORY.git
 git push -u origin main
@@ -85,7 +87,7 @@ Nếu repo đã có source, clone trước; sao lưu, chép source vào checkout
 Có vercel.json. Có thể dùng Netlify: Build `npm run build`, Publish `dist`; không cần backend. Tích hợp Git cho cả hai được thiết lập trong tài khoản hosting của Boss; source này chưa được push/deploy vào tài khoản nào.
 
 ## 9. Nâng cấp và quay lại
-Không cần migration. Trước khi đổi source, xuất các vùng đo cần giữ và lưu ZIP bản hiện tại. Có thể redeploy commit/bản V1.1.0 để quay lại. Không reset database vì bản này không có database.
+Không cần migration. Trước khi đổi source, xuất các vùng đo cần giữ và lưu ZIP bản hiện tại. Có thể redeploy commit/bản V1.2.0 để quay lại. Không reset database vì bản này không có database.
 
 ## 10. Lỗi thường gặp
 - Bản đồ không tải: kiểm tra Internet, bộ chặn nội dung và tileUrl/attribution. Dùng nút Thử lại; không dùng file://. Không thay bản đồ lỗi bằng ảnh minh họa.
@@ -96,14 +98,14 @@ Không cần migration. Trước khi đổi source, xuất các vùng đo cần 
 - Popup chỉ scroll bên trong; Escape hoặc Đóng để đóng.
 
 ## 11. Phiên bản sau
-V1.3.0 — Multi-Layer Planning GIS: quản lý lớp, chú giải và độ trong suốt. Chỉ hiển thị lớp quy hoạch khi có nguồn, phạm vi, hệ tọa độ và quyền sử dụng được xác minh. Chưa tự động triển khai bản sau. Xem toàn bộ ROADMAP.md.
+V1.4.0 — Planning Time Machine: mốc thời gian hồ sơ và so sánh những bản/lớp có thời điểm xác minh. Không tự tạo lớp lịch sử khi chưa có nguồn. Chưa triển khai. Xem full ROADMAP.md.
 Để nâng cấp, gửi lại ZIP mới nhất và nêu phiên bản cần thực hiện. Không mặc định nguồn của phiên làm việc cũ còn tồn tại.
 
 ## Nhận diện chính thức
 - Tên hiển thị và prefix file xuất: `LUPVEX`.
 - Tên package và khóa cấu hình giao diện: `lupvex`, `lupvex-theme`.
-- ZIP source: `LUPVEX-V1.2.0-Official-Planning-Integration.zip`.
-- Bản hiện tại V1.2.0. V1.0.0–V1.1.0 đã bàn giao; V1.3.0 trở đi chưa triển khai.
+- ZIP source: `LUPVEX-V1.3.0-Multi-Layer-Planning-GIS.zip`.
+- Bản hiện tại V1.3.0: đã bàn giao bộ quản lý lớp; phần GIS quy hoạch chờ nguồn đủ điều kiện. V1.0.0–V1.2.0 đã bàn giao; V1.4.0 trở đi chưa triển khai.
 - Khi cập nhật trên cùng tên miền, lựa chọn giao diện cũ được đọc dự phòng để giữ thiết lập thiết bị.
 
 ## 12. Dùng tra cứu hành chính V1.1.0
@@ -123,7 +125,7 @@ V1.3.0 — Multi-Layer Planning GIS: quản lý lớp, chú giải và độ tro
 - Bản đồ ranh OCHA là tham khảo. Giảm chi tiết 0,001 độ để hiển thị; không dùng làm căn cứ đo diện tích pháp lý.
 
 ### Triển khai bản nâng cấp
-Thay source V1.1.0 bằng ZIP V1.2.0 đầy đủ, chạy `npm ci`, `npm test`, `npm run build`; push repo như bình thường. Giữ toàn bộ thư mục public/data và public/licenses. Không chỉ chép JS mà bỏ dữ liệu.
+Thay source V1.2.0 bằng ZIP V1.3.0 đầy đủ, chạy `npm ci`, `npm test`, `npm run build`; push repo như bình thường. Giữ toàn bộ thư mục public/data và public/licenses. Không chỉ chép JS mà bỏ dữ liệu.
 Không cần chạy migration mới, không cần ENV mới. Danh mục và ranh giới được phục vụ cùng ứng dụng static; bản đồ nền và tìm địa điểm vẫn cần Internet. Chưa có chế độ offline/PWA hoàn chỉnh.
 
 Phạm vi tên cũ: danh mục trước sắp xếp 01/07/2025 theo nguồn, không phải toàn bộ địa danh qua mọi thời kỳ lịch sử.
@@ -143,3 +145,27 @@ Phạm vi tên cũ: danh mục trước sắp xếp 01/07/2025 theo nguồn, kh�
 - Danh mục quy hoạch mới chỉ tải khi mở mục này. PDF mở trực tiếp từ Chính phủ, không đóng gói vào ZIP. Dữ liệu hành chính cũ giữ nguyên, chưa tách nhỏ.
 - Không có lớp GIS quy hoạch, truy vấn quy hoạch theo tọa độ/thửa, OCR bản đồ, kết luận pháp lý hoặc giá đất trong V1.2.0.
 - Không ENV mới, không migration, không cần tài khoản. Không tự push GitHub hoặc deploy.
+
+## 14. Dùng quản lý lớp V1.3.0
+1. Nhấn **Lớp bản đồ** trên bản đồ, hoặc **Lớp bản đồ & chú giải** trong công cụ. Trên mobile bảng này mở ở đáy màn hình, tự đóng sheet tìm kiếm để tránh chồng nhau.
+2. Tick bật/tắt OpenStreetMap, Ranh tỉnh OCHA và Địa phương đang chọn. Lớp địa phương chỉ bật được sau khi xem một địa phương trên bản đồ từ hồ sơ hành chính/quy hoạch.
+3. Kéo **Độ hiển thị**: 100% hiện nguyên lớp, 0% làm lớp trong suốt. Không thay đổi dữ liệu hoặc diện tích nguồn.
+4. Dùng **Lên/Xuống** đổi thứ tự lớp phủ theo danh sách trên xuống dưới. Bản đồ nền luôn dưới các lớp phủ; vùng đo và marker ở trên các lớp này.
+5. Mở **Nguồn, phạm vi & chú giải** để xem cơ quan, mốc hình học, CRS, điều kiện dùng và giới hạn. **Đến phạm vi lớp** của OCHA mở vùng nhìn Việt Nam xấp xỉ, không phải một kết luận ranh pháp lý.
+6. **Chú giải lớp đang bật** nằm dưới nút lớp trên bản đồ, chỉ liệt kê lớp đang bật. Màu xanh/vàng là ký hiệu ranh và lựa chọn của LUPVEX, không phải mã mục đích sử dụng đất.
+7. **Khôi phục** đưa opacity về 100%, thứ tự mặc định, bật nền/ranh và lớp lựa chọn nếu đã có. Đóng trái, Xem bản đồ phải; Escape đóng bảng.
+8. Lưu tự động trên thiết bị: opacity, thứ tự lớp phủ, bật/tắt nền và ranh. Không lưu địa phương đang chọn, tọa độ GPS, vùng đo hoặc việc bật lớp WMS. Không đồng bộ thiết bị.
+
+### Dữ liệu và phạm vi kỹ thuật
+- `public/data/layers.json`: registry nguồn GIS. Dữ liệu đã khảo sát của TP.HCM có status restricted, không được tạo tile layer, gọi GetMap hoặc tải chú giải ở runtime.
+- Có adapter WMS 1.1.1 EPSG:3857, ảnh PNG trong suốt, bounds WGS84, nguồn/chú giải/quyền sử dụng từ registry đủ điều kiện. Chưa có entry approved trong bản bàn giao; adapter chưa được nghiệm thu với lớp quy hoạch được cấp quyền.
+- Chưa có giao diện thêm URL tự do, reprojection VN-2000, adapter WMTS, upload GeoTIFF hay georeference PDF. Không coi hệ thống hỗ trợ mọi chuẩn GIS.
+- Khi một nguồn lỗi, có thông báo và thử lại cho từng lớp; không thay bằng ảnh minh họa. Mất registry quy hoạch không làm mất lớp nền/hành chính.
+- Danh mục 14 văn bản của V1.2.0 giữ nguyên snapshot, không gắn nhãn đã tái rà soát pháp lý trong V1.3.0.
+- Không thay dependency, ENV hay database. **Không cần chạy migration mới.** Giữ tất cả public/data và public/licenses khi thay source.
+
+### Khắc phục quản lý lớp
+- Bản đồ trống: kiểm tra tick lớp và độ hiển thị 0%; dùng Khôi phục. Bản đồ nền tắt sẽ không tải tile cho vùng nhìn mới.
+- Lớp địa phương đang chọn bị khóa: mở một hồ sơ hành chính và chọn Xem ranh tỉnh trên bản đồ.
+- Không thấy quy hoạch: bản này ghi rõ 0 lớp đủ điều kiện tích hợp. Dùng liên kết cổng chính thức hoặc hồ sơ văn bản để tra cứu; không coi vùng trống là không có quy hoạch.
+- Không giữ cấu hình: trình duyệt có thể chặn hoặc xóa localStorage. Các chức năng xem lớp vẫn hoạt động trong phiên.

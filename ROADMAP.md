@@ -8,8 +8,8 @@ Tên chính thức: LUPVEX — Land Use Planning & Valuation EXplorer. Lộ trì
 |---|---|---|---|
 | V1.0.0 | Core Map Foundation | Khung ứng dụng, bản đồ, GPS, tìm kiếm, đo đạc, responsive | Đã xây dựng và bàn giao |
 | V1.1.0 | National Administrative Data | Địa giới hành chính, tìm kiếm địa danh cũ và mới | Đã xây dựng và bàn giao |
-| V1.2.0 | Official Planning Integration | Tích hợp hồ sơ quy hoạch chính thống | Đã xây dựng và bàn giao bản này; chờ nghiệm thu |
-| V1.3.0 | Multi-Layer Planning GIS | Bản đồ nhiều lớp, chú giải, điều chỉnh độ trong suốt | Chưa triển khai |
+| V1.2.0 | Official Planning Integration | Tích hợp hồ sơ quy hoạch chính thống | Đã xây dựng và bàn giao |
+| V1.3.0 | Multi-Layer Planning GIS | Bản đồ nhiều lớp, chú giải, điều chỉnh độ trong suốt | Bản này: bàn giao bộ quản lý lớp; GIS quy hoạch chưa tích hợp |
 | V1.4.0 | Planning Time Machine | Quy hoạch theo mốc thời gian và so sánh | Chưa triển khai |
 | V1.5.0 | Parcel & Land Inspector | Số tờ, số thửa, phân tích khu đất | Chưa triển khai |
 | V1.6.0 | Government Land Price | Bảng giá đất Nhà nước, tra cứu theo tuyến đường | Chưa triển khai |
@@ -65,12 +65,25 @@ Tên chính thức: LUPVEX — Land Use Planning & Valuation EXplorer. Lộ trì
 - Giữ phạm vi văn bản trước sắp xếp; không biến công văn chủ trương thành quyết định phê duyệt.
 - Chưa có GIS quy hoạch; bản đồ chỉ có ranh hành chính tham khảo. Xem PLANNING-SOURCES.md.
 
-## V1.3.0 — Multi-Layer Planning GIS: đề xuất tiếp theo, chưa triển khai
-- Danh sách lớp theo nhóm nền/hành chính/quy hoạch, bật tắt, thứ tự lớp, điều chỉnh độ trong suốt và chú giải theo ký hiệu nguồn.
-- Mỗi lớp có nguồn, thời điểm, phạm vi, CRS, quyền sử dụng, liên kết văn bản và trạng thái tải rõ ràng.
-- Khảo sát nguồn chính thống cung cấp WMS/WMTS/GeoJSON hoặc raster có tọa độ và được phép dùng; chỉ bật lớp đã kiểm chứng. Chưa có nguồn đủ điều kiện thì báo chưa tích hợp.
-- Tách lớp hành chính khỏi quy hoạch; không tô màu giả quy hoạch và không tự georeference PDF để khẳng định ranh pháp lý.
-- Tối ưu thao tác desktop/mobile, kiểm tra CRS/extent, attribution, lỗi dịch vụ và giới hạn zoom.
-- Chưa bao gồm so sánh thời gian (V1.4.0), phân tích thửa (V1.5.0) hoặc mở rộng toàn quốc (V2.0.0).
+## V1.3.0 — Multi-Layer Planning GIS: bản này
 
-Tiến độ bàn giao: **3/26 phiên bản (11,5% theo số phiên bản; không đại diện khối lượng công việc), còn 23 phiên bản chưa triển khai**.
+| Hạng mục | Trạng thái bàn giao |
+|---|---|
+| Bật/tắt lớp nền, ranh tỉnh, lựa chọn | Đã xây dựng và kiểm tra |
+| Độ hiển thị 0–100%, thứ tự lớp phủ | Đã xây dựng và kiểm tra |
+| Chú giải lớp đang bật, metadata, phạm vi | Đã xây dựng và kiểm tra |
+| Lưu cấu hình thiết bị và Khôi phục | Đã xây dựng và kiểm tra |
+| Desktop/mobile, trạng thái lỗi/thử lại | Đã xây dựng; giới hạn kiểm tra ở VALIDATION.md |
+| Adapter WMS 1.1.1 EPSG:3857 có điều kiện | Có source; chưa nghiệm thu với dịch vụ quy hoạch được cấp quyền |
+| Lớp GIS quy hoạch thực tế | **Chưa tích hợp: 0 lớp** |
+
+Nguồn khảo sát TP.HCM có metadata yêu cầu chấp thuận bằng văn bản ngoài các mục đích cho phép; chưa xác minh đủ layer/extent/legend được nhúng. Chỉ lưu metadata và dẫn đến cổng chính thức. Xem GIS-SOURCES.md. Không đánh dấu phần độ phủ GIS hoàn thành.
+
+## V1.4.0 — Planning Time Machine: phiên bản tiếp theo, chưa triển khai
+- Dòng thời gian hồ sơ theo ngày ban hành/ngày hiệu lực có căn cứ; phân biệt hai mốc này và mốc cập nhật nguồn.
+- Chọn hai hồ sơ/mốc để đối chiếu phạm vi, cơ quan, thời kỳ và loại văn bản; quan hệ sửa đổi/thay thế chỉ khi có chứng cứ.
+- Bộ lọc địa phương/cấp quy hoạch dùng chung với hồ sơ V1.2.0.
+- So sánh lớp bản đồ tại hai thời điểm chỉ khi có hai nguồn GIS được phép sử dụng, cùng phạm vi và mốc xác minh. Chưa có thì báo thiếu dữ liệu, không tự tạo ảnh lịch sử.
+- Chưa kết luận hiệu lực hiện hành tự động hoặc phân tích pháp lý theo thửa.
+
+Tiến độ: **đã bàn giao 4 gói phiên bản; 3 bản trước hoàn thành phạm vi đã nêu, V1.3.0 đã có bộ quản lý lớp nhưng còn phần GIS quy hoạch chưa tích hợp. 22 phiên bản V1.4.0–V4.0.0 chưa triển khai.** Không quy đổi thành % hoàn thiện dữ liệu toàn quốc.

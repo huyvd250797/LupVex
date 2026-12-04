@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-04",
+  "planning": [
+    {
+      "id": "hcm-planning-candidate",
+      "title": "Quy hoạch phân khu 1/2000 · TP.HCM (nguồn đã khảo sát)",
+      "integrationStatus": "restricted",
+      "technicalVerified": false,
+      "permissionVerified": false,
+      "sourceUrl": "https://geoportal-stnmt.tphcm.gov.vn/geonetwork/srv/api/records/c6a3f541-64ea-4782-91da-2ae0f52eaede",
+      "portalUrl": "https://gisxaydung.tphcm.gov.vn/tracuuttqh",
+      "sourceDate": "Metadata: bản 5/2022; sửa metadata 01/05/2023, không phải xác nhận quy hoạch mới nhất",
+      "reviewedAt": "2026-12-04",
+      "scope": "Theo hồ sơ nguồn TP.HCM trước sắp xếp; liên kết dịch vụ nêu khu vực Thủ Đức. Chưa xác minh extent của lớp có thể nhúng.",
+      "crs": null,
+      "bounds": null,
+      "reason": "Metadata yêu cầu văn bản chấp thuận cho việc sử dụng ngoài các mục đích được nguồn cho phép. LUPVEX chưa có bằng chứng chấp thuận; chưa xác minh đủ layer/extent/legend để nhúng.",
+      "permissionNote": "Nguồn quy định miễn phí đối với cơ quan, tổ chức quản lý nhà nước cho nghiên cứu, học thuật, phi lợi nhuận; các trường hợp ngoài mục đích đó phải có ý kiến chấp thuận bằng văn bản của đơn vị quản lý.",
+      "capabilitiesUrl": "https://geodata-stnmt.tphcm.gov.vn/geoserver/wms?service=WMS&version=1.1.1&request=GetCapabilities",
+      "capabilitiesSHA256": "bebfe0ef01e49c3c81f72ccf368d8ee48ffdb144e1e32c75c806707eabf24a6b",
+      "capabilitiesBytes": 1136033,
+      "portalEvidenceUrl": "https://ttbc-hcm.gov.vn/tp-hcm-van-hanh-thu-nghiem-cong-thong-tin-cong-khai-du-lieu-quy-hoach-tren-nen-tang-gis-1021375.html"
+    }
+  ]
+}

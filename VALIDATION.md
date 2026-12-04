@@ -1,28 +1,34 @@
-# LUPVEX V1.2.0 — Official Planning Integration: kiểm tra phát hành
+# LUPVEX V1.3.0 — Multi-Layer Planning GIS: kiểm tra phát hành
 
-Ngày 04/12/2026. Nâng cấp từ ZIP LUPVEX-V1.1.0-National-Administrative-Data(1).zip Boss đính kèm. Node 24.22.3, npm 11.19.1.
+Ngày 04/12/2026. Nền nâng cấp: đúng ZIP LUPVEX-V1.2.0-Official-Planning-Integration.zip Boss đính kèm. Node 24.22.3, npm 11.19.1.
 
-| Hạng mục | Kết quả thực tế |
+## Kết quả kiểm tra
+
+| Hạng mục | Kết quả và bằng chứng |
 |---|---|
-| Unit/data tests | 21/21 đạt: giữ 13 kiểm tra đo đạc/hành chính, thêm 8 kiểm tra quy hoạch |
-| Production build | `npm run build` thành công |
-| Nguồn | 14 trang công bố Chính phủ được đọc/đối chiếu; 16 PDF tải thành công, kiểm tra header/kích thước/SHA-256; không đóng gói PDF |
-| Ngày hiệu lực | 5 căn cứ Công báo; 9 chưa xác minh để null, không lấy ngày ban hành thay thế |
-| Độ phủ | Tính từ bản ghi: 14 hồ sơ, 5/34 địa phương, 0 lớp GIS quy hoạch; bộ chọn gọn khớp 34 mã/tên bộ dữ liệu hành chính |
-| Tìm kiếm desktop | Tìm không dấu binh duong + TP.HCM trả đúng 790/QĐ-TTg, giữ phạm vi Bình Dương trước sắp xếp |
-| Hồ sơ desktop | Hiển thị cơ quan/người ký/ngày/phạm vi/tài liệu gốc; hồ sơ 702 có cảnh báo chủ trương, ngày hiệu lực chưa xác minh và liên kết 586 |
-| Địa phương trống | Cao Bằng báo chưa tích hợp, không kết luận địa phương không có quy hoạch; có link cổng Bộ Xây dựng |
-| Bảng độ phủ | Đủ 34 địa phương, số hồ sơ 2/2/3/3/4 ở 5 nơi, còn lại chưa tích hợp |
-| Mobile | Iframe 390×844: mở sheet, hồ sơ hành chính Hà Nội → hồ sơ quy hoạch lọc đúng 2 kết quả; mở 1569 có nguồn hiệu lực Công báo, footer đọc được; xem địa phương tự ẩn sheet và báo ranh hành chính tham khảo |
-| Roadmap | Browser hiển thị đủ 26 phiên bản, V1.0–V1.2 đã bàn giao, V1.3–V4.0 chưa triển khai |
-| Regression | Giữ nguyên 13 kiểm tra cũ và bộ dữ liệu hành chính/ranh tỉnh; không thay engine đo đạc/GPS |
-| ZIP | CRC và danh mục file đã kiểm tra; đủ source, dữ liệu, giấy phép, lockfile, tài liệu; không node_modules/dist/PDF nghiên cứu/trang QA |
-| Database / ENV | Không migration hoặc ENV mới |
-| GitHub / Vercel | Chưa push/deploy vào tài khoản Boss; cấu hình Vercel giữ trong ZIP |
+| Logic / data | 30/30 đạt: giữ 21 kiểm tra cũ và thêm 9 kiểm tra registry, quyền/CRS/extent, opacity, restore, reorder và trạng thái |
+| Production build | npm run build thành công |
+| Registry thực tế | 1 nguồn quy hoạch khảo sát ghi restricted; 0 entry approved; mọi hồ sơ V1.2.0 giữ planningGeometry null |
+| Nguồn GIS | Metadata chính thức và WMS GetCapabilities đã đọc; HTTP 200 XML 1.136.033 byte. Lưu SHA-256; không gọi GetMap cho nguồn hạn chế |
+| Desktop panel | Mở/đóng, checkbox, opacity, reorder, nguồn, trạng thái tích hợp và footer hoạt động |
+| Opacity / thứ tự | Kéo ranh về 0 bằng bàn phím; DOM pane opacity 0, z-index đổi theo thứ tự; không sửa dữ liệu hình học |
+| Tắt bản đồ nền | Checkbox tắt, không còn img tile trong tile pane; ranh vẫn tồn tại, có trạng thái đang tắt |
+| Cấu hình thiết bị | Reload giữ nền tắt, ranh opacity 0 và thứ tự mới; Khôi phục bật nền/ranh, opacity 100, thứ tự mặc định |
+| Lựa chọn độc lập | Mở Hà Nội từ hồ sơ → bản đồ, tắt ranh toàn quốc còn đúng 1 path lựa chọn, tắt lựa chọn không còn ranh; không dùng lớp quy hoạch giả |
+| Ghi công | Sau tắt toàn bộ lớp OCHA, attribution chỉ còn Leaflet/OSM; bật lại OCHA có ghi công; không tích lũy số lần addAttribution |
+| Chú giải | Khi chỉ nền bật, chú giải chỉ còn OSM; khi bật ranh/lựa chọn có ký hiệu tương ứng, không phải mã loại đất |
+| Mobile | Khung iframe 390×844: mở bảng lớp dạng bottom sheet, footer Đóng trái/Xem bản đồ phải, nút tìm kiếm ẩn khi bảng lớp mở; Light và Dark đọc được |
+| Đo đạc regression | Mobile chọn chế độ khoảng cách, thêm 2 điểm qua map, thấy kết quả 523,09 km và nút Xuất GeoJSON khả dụng; pane đo riêng phía trên lớp phủ |
+| Hồ sơ quy hoạch regression | Tab vẫn tải danh mục 14 hồ sơ, đúng 5/34 địa phương và 0 lớp quy hoạch; bộ dữ liệu không thay đổi |
+| Full roadmap | Browser đủ 26 phiên bản; V1.0–V1.2 đã bàn giao, V1.3 ghi bộ quản lý lớp bàn giao/GIS chưa tích hợp, V1.4–V4.0 chưa triển khai |
+| ZIP | Kiểm tra CRC, file bắt buộc, version và đối chiếu dataset với ZIP đầu vào; không node_modules/dist/secret/trang QA/XML nghiên cứu/raster |
+| Database / ENV | Không cần migration mới hoặc ENV mới |
+| GitHub / deploy | Chưa push/deploy; cấu hình Vercel giữ trong source |
 
 ## Giới hạn xác minh
-- Kiểm tra mobile là khung hiển thị 390px trong browser, chưa phải thiết bị cảm ứng/GPS thật. Chưa thử lại GPS phần cứng hay mọi trạng thái mạng/trình duyệt.
-- 21 kiểm tra là logic/data cục bộ; không phải kiểm thử trực tuyến xác nhận pháp lý. Bộ lọc kết hợp và sắp xếp kiểm tra qua unit tests, không khẳng định mọi tổ hợp UI đã thử thủ công.
-- Không rà soát đầy đủ mọi văn bản sửa đổi/thay thế hoặc xác nhận văn bản hiện áp dụng toàn bộ. Nguồn kiểm tra theo đợt ngày 04/12/2026, không đồng bộ liên tục.
-- Không có polygon cấp xã, quy hoạch hoặc thửa đất. OCHA là ranh tham khảo theo mốc riêng. Các giới hạn nguồn hành chính V1.1.0 tiếp tục áp dụng ở DATA-SOURCES.md.
-- Không khẳng định toàn bộ 3.321 đơn vị và 10.618 quan hệ đã đối chiếu pháp lý; không khẳng định bộ văn bản mới nhất/toàn quốc.
+- Không có lớp quy hoạch đủ quyền/metadata để nghiệm thu GetMap tại runtime. Adapter WMS có source và kiểm tra điều kiện, chưa được xác nhận hoạt động end-to-end trên dịch vụ quy hoạch được cấp quyền.
+- Trạng thái lỗi/thử lại và race tải ranh có xử lý source; chưa mô phỏng đầy đủ mọi lỗi mạng, CORS, PNG rỗng hoặc tình huống request chậm trên mọi trình duyệt. Không tuyên bố 30 tests là E2E hay xác nhận pháp lý.
+- Mobile là khung 390px, chưa kiểm tra cảm ứng/GPS trên thiết bị thật. Chưa kiểm thử lại mọi quyền GPS, full screen hoặc tải file trên iOS.
+- Extent xem Việt Nam của lớp OCHA là vùng nhìn xấp xỉ; không phải tọa độ ranh pháp lý. Giới hạn polygon xã/thửa/hiệu lực văn bản từ V1.2.0 tiếp tục áp dụng.
+- Lưu cấu hình chỉ trên thiết bị. Nếu chặn/xóa localStorage sẽ trở về mặc định, không có đồng bộ tài khoản.
+- Không xác nhận cập nhật pháp lý toàn quốc hoặc văn bản hiện còn áp dụng toàn bộ. Hồ sơ PDF giữ snapshot V1.2.0; nguồn GIS khảo sát là metadata của dataset có mốc cũ, không phải lớp hiện hành toàn TP.HCM.
