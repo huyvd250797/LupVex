@@ -4,3 +4,7 @@ dist/
 .env.*
 !.env.example
 *.log
+data-cache/
+scripts/law-*.html
+scripts/law-*.txt
+scripts/laws.json

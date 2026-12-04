@@ -1,28 +1,26 @@
-# LUPVEX V1.0.0 — Kiểm tra thực tế
+# LUPVEX V1.1.0 — National Administrative Data: kiểm tra phát hành
 
-Ngày: 04/12/2026. Môi trường Node 24.22.3, npm 11.19.1.
+Ngày 04/12/2026. Nâng cấp từ đúng ZIP LUPVEX V1.0.0 Boss đính kèm. Node 24.22.3, npm 11.19.1.
 
-| Hạng mục | Kết quả |
+| Hạng mục | Kết quả thực tế |
 |---|---|
-| npm ci / lockfile | Có package-lock.json; dependency cài thành công |
-| npm test | 5/5 đạt: tọa độ, khoảng cách, diện tích/chu vi, GeoJSON, vùng không hợp lệ |
-| npm run build | Production build đạt |
-| Bản đồ OSM thật trên trình duyệt | Tải được tile, zoom, tỷ lệ và attribution |
-| Tìm Biên Hòa | API Photon trả 8 kết quả, chọn kết quả chuyển đến 10.914213, 106.891604 |
-| Đo vùng desktop | Vẽ 3 điểm hiển thị diện tích/chu vi; hoàn tác về 2 điểm khóa nút xuất |
-| Tọa độ không hợp lệ | 91,106 hiển thị lỗi phạm vi; không điều hướng |
-| Trung tâm nguồn | Hiển thị đúng nguồn bản đồ/tìm kiếm và giới hạn dữ liệu |
-| Khung mobile 390×844 | Đã xem qua iframe viewport thật; bottom sheet, tìm tọa độ và chuyển chế độ đo hoạt động; sửa overflow ngoài trang |
-| GPS phần cứng | Chưa xác minh trên điện thoại thật; cần Boss thử HTTPS và cho phép vị trí |
-| Tải file GeoJSON qua trình duyệt | Mã xuất đã triển khai, hình học được unit test; chưa kiểm tra file tải trên điện thoại thật |
-| Mất mạng/API giới hạn | Có xử lý lỗi/timeout; chưa mô phỏng tất cả trạng thái nhà cung cấp |
-| GitHub / Vercel | Chưa push/deploy vào tài khoản Boss; source sẵn cấu hình Vercel |
+| Unit/data tests | 13/13 đạt: 8 kiểm tra hành chính/hình học + 5 kiểm tra đo đạc cũ |
+| Production build | `npm run build` thành công |
+| Dữ liệu danh mục | 34 mã tỉnh duy nhất, 3.321 mã xã duy nhất, 10.618 quan hệ, 63 tên tỉnh trước sắp xếp; kiểm tra số lượng theo tỉnh và đích liên kết, không tự điền trường thiếu |
+| Ranh giới | 34 feature OCHA, join đủ 34 mã tỉnh, polygon ring khép kín, tọa độ hợp lệ; Shapely kiểm tra topology sau giảm chi tiết |
+| Search desktop | Tìm không dấu Cống Vị hiển thị nhiều đích Giảng Võ/Ngọc Hà, phạm vi một phần/phần còn lại, source và mã đúng tập nguồn |
+| Provincial alias | Tìm Bình Dương với bộ lọc cấp tỉnh trả một đích TP.HCM; xem hồ sơ và zoom đúng ranh tỉnh |
+| Filter & pagination | Unit test lọc tỉnh/cấp/mốc, tìm mã có 0 đầu, tên trùng ở nhiều tỉnh và phân trang không lặp |
+| V1.0.0 regression browser | Đo khoảng cách với ranh tỉnh bật vẫn thêm được 2 điểm, có kết quả và nút xuất; kiểm tra tính toán địa lý cũ vẫn đạt |
+| Mobile | Xem khung iframe 390×844: mở/đóng sheet, tìm Bến Nghé, mở hồ sơ Sài Gòn, đọc nguồn, nút Đóng trái/Xem tỉnh phải, chuyển đến bản đồ và tự ẩn sheet |
+| Full roadmap | Browser hiển thị đủ 26 phiên bản; V1.0.0 và V1.1.0 đánh dấu bàn giao, V1.2.0–V4.0.0 chưa triển khai |
+| Browser error log | Trong phần log xem được chỉ thấy lỗi tiện ích trình duyệt; không thấy lỗi source LUPVEX ở các luồng đã thử |
+| ZIP | Kiểm tra CRC, đủ source/dataset/licenses/lockfile/tài liệu, không có node_modules/dist/secret |
+| Database | Không dùng database; không có migration mới |
+| GitHub/Vercel | Chưa push/deploy vào tài khoản Boss; giữ cấu hình Vercel trong ZIP |
 
-Không dùng mock response, tile giả, hoặc dữ liệu quy hoạch/thửa/giá đất tạo sẵn để chạy kiểm tra giao diện. Các tọa độ tổng hợp trong unit test chỉ kiểm tra toán học, không hiển thị như dữ liệu đất trong app.
-
-## Bản đổi tên chính thức LUPVEX — 04/12/2026
-- npm test: 5/5 đạt sau khi đổi tên.
-- npm run build: production build thành công sau khi đổi tên.
-- Kiểm tra metadata, header, package/lockfile, prefix GeoJSON và tài liệu: LUPVEX/lupvex nhất quán.
-- Giữ các khóa theme cũ chỉ để đọc dự phòng; thiết lập mới dùng lupvex-theme.
-- Các kiểm tra trình duyệt ở bảng trên thực hiện trên cùng chức năng trước khi đổi tên. Lần sửa tên này kiểm tra source và production build, không chạy lại GPS trên thiết bị thật.
+## Giới hạn xác minh còn lại
+- Chưa thử GPS phần cứng trên điện thoại thật, mọi trình duyệt hoặc mọi trạng thái mất mạng. Không có kiểm thử thiết bị thật để khẳng định cảm ứng/GPS hoàn hảo.
+- Không tuyên bố đối chiếu pháp lý đầy đủ 3.321 đơn vị và 10.618 quan hệ. Chi tiết nguồn, trường thiếu, lỗi tải một số nghị quyết và mốc dữ liệu ở DATA-SOURCES.md.
+- Không có polygon cấp xã. OCHA là ranh giới tham khảo cấp tỉnh theo mốc nguồn, không phải bản đồ địa chính.
+- Không khẳng định cập nhật mọi văn bản sau 20/09/2026.

@@ -1,0 +1,7 @@
+Source: OCHA Regional Office for Asia and the Pacific / HDX, Viet Nam COD-AB v02.
+Dataset: https://data.humdata.org/dataset/cod-ab-vnm
+License: Creative Commons Attribution 3.0 IGO
+https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Changes by LUPVEX: simplified display geometries, retained province codes, labels joined to administrative catalogue.
+No endorsement by OCHA or the United Nations is implied.
+The designations and boundaries shown do not imply any opinion by the United Nations concerning legal status or delimitation of frontiers or boundaries.

@@ -1,7 +1,7 @@
-# LUPVEX V1.0.0 — Core Map Foundation
+# LUPVEX V1.1.0 — National Administrative Data
 
 LUPVEX là tên chính thức được Boss chốt ngày 04/12/2026, viết tắt từ **Land Use Planning & Valuation EXplorer**: khám phá quy hoạch sử dụng đất và định giá. Đây là định hướng dài hạn; V1.0.0 mới triển khai bản đồ nền, tìm kiếm và đo đạc. Dự án độc lập với VietWards.
-Bản đầu có bản đồ thật, tìm kiếm, GPS, đo khoảng cách/diện tích và xuất GeoJSON.
+Bản V1.1.0 bổ sung danh mục hành chính cũ/mới và ranh giới cấp tỉnh có nguồn, giữ bản đồ, GPS, đo đạc và xuất GeoJSON của V1.0.0.
 
 ## 1. Chức năng
 - Bản đồ Leaflet/OpenStreetMap: kéo, zoom, thước tỷ lệ, về góc nhìn Việt Nam, toàn màn hình nếu trình duyệt hỗ trợ.
@@ -16,7 +16,7 @@ Bản đầu có bản đồ thật, tìm kiếm, GPS, đo khoảng cách/diện
 
 ## 2. Công nghệ & môi trường
 Vite 8.4.1, JavaScript ES modules, Leaflet 1.9.4, Turf 7.5.1; Node >=22.12.0, khuyến nghị Node 24 LTS. Phiên bản cài thực tế được khóa trong package-lock.json.
-Không cần Supabase, tài khoản hay database cho V1.0.0. Không có SQL migration.
+Không cần Supabase, tài khoản hay database cho V1.1.0. Không có SQL migration.
 Cần Internet để tải bản đồ/tìm địa điểm. Không có tính năng tải bản đồ offline.
 
 ## 3. Chạy local
@@ -50,7 +50,7 @@ Chỉ điền nguồn tin cậy do quản trị kiểm soát. Không đặt secr
 - Không dùng public Nominatim làm dịch vụ tìm kiếm generic.
 - Thời điểm truy xuất không phải ngày hiệu lực hoặc ngày cập nhật hồ sơ. Tile không có thời điểm hiệu lực từng khu vực được xác minh; ứng dụng không tự tạo ngày cập nhật.
 - GPS được thiết bị cung cấp. Truy vấn tìm kiếm gửi đến Photon, vùng bản đồ xem/IP được nhà cung cấp tile nhìn thấy. Không có backend thu thập GPS của ứng dụng. Theme lưu localStorage; vùng đo chỉ ở bộ nhớ và mất khi tải lại trang trừ khi đã xuất GeoJSON.
-- Chưa có quy hoạch, địa giới chuẩn, thông tin thửa, giá đất, vệ tinh hay pháp lý. Không có dữ liệu giả/seed/demo trong sản phẩm.
+- V1.1.0 có danh mục hành chính và ranh tỉnh tham khảo OCHA; chưa có polygon cấp xã, quy hoạch, thông tin thửa, giá đất, vệ tinh hoặc kết luận pháp lý. Không có dữ liệu giả/seed/demo trong sản phẩm.
 - Đo geodesic trên mô hình cầu bằng Turf, không phải phép đo chiếu VN-2000; không tính cao độ. Chỉ tham khảo; không thay thế trích đo địa chính, diện tích trên giấy chứng nhận hay kết luận pháp lý.
 
 ## 6. Kiểm tra & build
@@ -67,7 +67,7 @@ Tạo repository trống trong tài khoản của Boss, thay URL đích thật:
 ```bash
 git init
 git add .
-git commit -m "LUPVEX V1.0.0 Core Map Foundation"
+git commit -m "LUPVEX V1.1.0 National Administrative Data"
 git branch -M main
 git remote add origin https://github.com/YOUR_ACCOUNT/YOUR_REPOSITORY.git
 git push -u origin main
@@ -94,12 +94,34 @@ Không cần migration. Trước khi đổi source, xuất các vùng đo cần 
 - Popup chỉ scroll bên trong; Escape hoặc Đóng để đóng.
 
 ## 11. Phiên bản sau
-V1.1.0 — National Administrative Data: danh mục chính thức, quan hệ địa danh cũ/mới, nguồn/ngày hiệu lực và hình học có căn cứ. Xem ROADMAP.md.
+V1.2.0 — Official Planning Integration: hồ sơ quy hoạch từ nguồn chính thống, số văn bản, hiệu lực và độ phủ được xác minh. Chưa tự động triển khai bản sau. Xem toàn bộ ROADMAP.md.
 Để nâng cấp, gửi lại ZIP mới nhất và nêu phiên bản cần thực hiện. Không mặc định nguồn của phiên làm việc cũ còn tồn tại.
 
 ## Nhận diện chính thức
 - Tên hiển thị và prefix file xuất: `LUPVEX`.
 - Tên package và khóa cấu hình giao diện: `lupvex`, `lupvex-theme`.
-- ZIP source: `LUPVEX-V1.0.0-Core-Map-Foundation.zip`.
-- Bản sửa tên giữ version V1.0.0; chưa triển khai V1.1.0.
+- ZIP source: `LUPVEX-V1.1.0-National-Administrative-Data.zip`.
+- Bản hiện tại V1.1.0. V1.0.0 đã bàn giao; V1.2.0 trở đi chưa triển khai.
 - Khi cập nhật trên cùng tên miền, lựa chọn giao diện cũ được đọc dự phòng để giữ thiết lập thiết bị.
+
+## 12. Dùng tra cứu hành chính V1.1.0
+1. Mở tab **Địa danh hành chính**. Nhập tên có/không dấu hoặc mã đơn vị; kết quả tìm ngay trên danh mục đóng gói, không gọi API cho mỗi phím.
+2. Lọc tỉnh/thành sau sắp xếp, cấp tỉnh/cấp xã và tên cũ/hiện tại. Để tất cả bộ lọc khi muốn tìm toàn quốc.
+3. Nhấn một kết quả để xem hồ sơ, nguồn và các quan hệ liên quan. Ví dụ Bình Dương cũ → TP.HCM; Bến Nghé → Sài Gòn; Cống Vị có phần vào nhiều đơn vị, không tự kết luận một số nhà thuộc đích nào.
+4. **Xem tỉnh trên bản đồ** zoom đến polygon cấp tỉnh có nguồn OCHA. Chưa có polygon xã, nên không đặt marker hoặc vẽ ranh xã giả.
+5. Công tắc **Ranh tỉnh · OCHA** bật/tắt lớp ranh. Nhấn một tỉnh trên lớp để xem hồ sơ. Khi đo đạc, nhấn bản đồ sẽ thêm điểm đo như V1.0.0.
+6. Tab **Địa điểm / tọa độ** giữ tìm địa điểm Photon và tìm WGS84. Không coi kết quả Photon là xác nhận hành chính pháp lý.
+7. **Nguồn & chất lượng dữ liệu** nêu rõ các mốc; bảng roadmap trong app đánh dấu bản đã bàn giao/chưa triển khai.
+
+### Các nguồn có mốc khác nhau
+- Danh mục tỉnh/mã: đối chiếu QĐ 19/2025/QĐ-TTg và thay đổi loại đơn vị tại NQ 30, 36, 39/2026/QH16.
+- 3.321 xã/phường/đặc khu và 10.618 quan hệ: tổng hợp Địa Chỉ Việt, CC BY 4.0, commit cố định; mốc theo nguồn 20/09/2026, dựng 02/11/2026. Chưa xác minh toàn bộ từng quan hệ với toàn văn nghị quyết.
+- Hình học 34 tỉnh: OCHA/HDX COD-AB v02, valid_on 25/09/2025, nguồn tạo 01/07/2025; metadata reviewed 30/09/2026. Nhãn tỉnh được nối theo mã; reviewed không có nghĩa là ranh mới năm 2026.
+- Không khẳng định cập nhật mọi thay đổi sau 20/09/2026; xem DATA-SOURCES.md và public/data/provenance.json.
+- Bản đồ ranh OCHA là tham khảo. Giảm chi tiết 0,001 độ để hiển thị; không dùng làm căn cứ đo diện tích pháp lý.
+
+### Triển khai bản nâng cấp
+Thay source V1.0.0 bằng ZIP V1.1.0 đầy đủ, chạy `npm ci`, `npm test`, `npm run build`; push repo như bình thường. Giữ toàn bộ thư mục public/data và public/licenses. Không chỉ chép JS mà bỏ dữ liệu.
+Không cần chạy migration mới, không cần ENV mới. Danh mục và ranh giới được phục vụ cùng ứng dụng static; bản đồ nền và tìm địa điểm vẫn cần Internet. Chưa có chế độ offline/PWA hoàn chỉnh.
+
+Phạm vi tên cũ: danh mục trước sắp xếp 01/07/2025 theo nguồn, không phải toàn bộ địa danh qua mọi thời kỳ lịch sử.

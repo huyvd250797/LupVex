@@ -2,10 +2,12 @@
 
 Tên chính thức: LUPVEX — Land Use Planning & Valuation EXplorer. Lộ trình giữ nguyên theo Boss, không tự triển khai phiên bản sau.
 
+**Quy ước bàn giao Boss đã chốt:** mỗi lần bàn giao phiên bản phải hiển thị toàn bộ roadmap V1.0.0–V4.0.0 trong phản hồi, giữ đầy đủ tên phiên bản, ghi rõ bản đã xây dựng/bàn giao và bản chưa triển khai; mô tả riêng phiên bản kế tiếp. Không chỉ liệt kê các bản gần nhất.
+
 | Phiên bản | Tên phiên bản | Nội dung phát triển | Trạng thái |
 |---|---|---|---|
-| V1.0.0 | Core Map Foundation | Khung ứng dụng, bản đồ, GPS, tìm kiếm, đo đạc, responsive | Đã xây dựng; chờ Boss nghiệm thu |
-| V1.1.0 | National Administrative Data | Địa giới hành chính, tìm kiếm địa danh cũ và mới | Chưa triển khai |
+| V1.0.0 | Core Map Foundation | Khung ứng dụng, bản đồ, GPS, tìm kiếm, đo đạc, responsive | Đã xây dựng và bàn giao |
+| V1.1.0 | National Administrative Data | Địa giới hành chính, tìm kiếm địa danh cũ và mới | Đã xây dựng và bàn giao bản này; chờ nghiệm thu |
 | V1.2.0 | Official Planning Integration | Tích hợp hồ sơ quy hoạch chính thống | Chưa triển khai |
 | V1.3.0 | Multi-Layer Planning GIS | Bản đồ nhiều lớp, chú giải, điều chỉnh độ trong suốt | Chưa triển khai |
 | V1.4.0 | Planning Time Machine | Quy hoạch theo mốc thời gian và so sánh | Chưa triển khai |
@@ -46,3 +48,19 @@ Tên chính thức: LUPVEX — Land Use Planning & Valuation EXplorer. Lộ trì
 - Phân biệt danh mục pháp lý và hình học địa giới; chỉ hiển thị polygon có nguồn/giấy phép.
 - Tìm tên cũ/mới và đồng bộ vị trí bản đồ; không tự suy diễn ranh giới từ tên.
 - Chưa có nguồn thì báo thiếu, không vẽ polygon giả hoặc gán dữ liệu OSM thành hồ sơ Nhà nước.
+
+## Kết quả V1.1.0
+- Danh mục tổng hợp: 34 tỉnh/thành, 3.321 xã/phường/đặc khu, 10.618 quan hệ cũ → mới.
+- Tìm có/không dấu, mã đơn vị, lọc tỉnh, cấp hành chính và tên cũ/hiện tại; giữ một tên cũ có nhiều đích.
+- Hình học cấp tỉnh OCHA/HDX, chọn polygon, tooltip và zoom; chưa có polygon cấp xã.
+- Tên/mã cấp tỉnh đối chiếu Chính phủ và các thay đổi loại đơn vị năm 2026; danh mục xã/quan hệ tổng hợp không được gắn nhãn đã xác minh toàn bộ.
+- Nguồn, giấy phép, mốc danh mục 20/09/2026, mốc hình học 25/09/2025, ngày truy xuất 04/12/2026; không khẳng định cập nhật mọi thay đổi sau mốc dữ liệu.
+- Full roadmap có trong source và hộp thoại ứng dụng, đánh dấu bản đã bàn giao và bản chưa triển khai.
+
+## V1.2.0 — Official Planning Integration (chưa triển khai)
+- Danh mục nguồn quy hoạch chính thống theo địa phương; lưu cơ quan ban hành, số văn bản, ngày hiệu lực, phạm vi và liên kết hồ sơ gốc.
+- Tìm hồ sơ quy hoạch theo địa phương và mở tài liệu từ nguồn chính thức, với trạng thái có dữ liệu/chưa có dữ liệu rõ ràng.
+- Chỉ tích hợp lớp GIS khi có quyền sử dụng, hệ tọa độ và phạm vi xác minh; không gán lớp hành chính thành lớp quy hoạch.
+- Báo độ phủ thực tế; không tuyên bố đã phủ toàn quốc khi nguồn còn thiếu.
+
+Tiến độ bàn giao: 2/26 phiên bản (7,7% theo số phiên bản; không đại diện khối lượng công việc), còn 24 phiên bản chưa triển khai.
