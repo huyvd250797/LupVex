@@ -1,7 +1,9 @@
-# LUPVEX V1.1.0 — National Administrative Data
+# LUPVEX V1.2.0 — Official Planning Integration
 
 LUPVEX là tên chính thức được Boss chốt ngày 04/12/2026, viết tắt từ **Land Use Planning & Valuation EXplorer**: khám phá quy hoạch sử dụng đất và định giá. Đây là định hướng dài hạn; V1.0.0 mới triển khai bản đồ nền, tìm kiếm và đo đạc. Dự án độc lập với VietWards.
 Bản V1.1.0 bổ sung danh mục hành chính cũ/mới và ranh giới cấp tỉnh có nguồn, giữ bản đồ, GPS, đo đạc và xuất GeoJSON của V1.0.0.
+
+Bản V1.2.0 thêm không gian **Hồ sơ quy hoạch**: 14 hồ sơ gốc Chính phủ, nhóm tra cứu 5/34 địa phương; chưa có lớp GIS quy hoạch. Xem PLANNING-SOURCES.md để đối chiếu từng hồ sơ.
 
 ## 1. Chức năng
 - Bản đồ Leaflet/OpenStreetMap: kéo, zoom, thước tỷ lệ, về góc nhìn Việt Nam, toàn màn hình nếu trình duyệt hỗ trợ.
@@ -16,7 +18,7 @@ Bản V1.1.0 bổ sung danh mục hành chính cũ/mới và ranh giới cấp t
 
 ## 2. Công nghệ & môi trường
 Vite 8.4.1, JavaScript ES modules, Leaflet 1.9.4, Turf 7.5.1; Node >=22.12.0, khuyến nghị Node 24 LTS. Phiên bản cài thực tế được khóa trong package-lock.json.
-Không cần Supabase, tài khoản hay database cho V1.1.0. Không có SQL migration.
+Không cần Supabase, tài khoản hay database cho V1.2.0. Không có SQL migration.
 Cần Internet để tải bản đồ/tìm địa điểm. Không có tính năng tải bản đồ offline.
 
 ## 3. Chạy local
@@ -50,7 +52,7 @@ Chỉ điền nguồn tin cậy do quản trị kiểm soát. Không đặt secr
 - Không dùng public Nominatim làm dịch vụ tìm kiếm generic.
 - Thời điểm truy xuất không phải ngày hiệu lực hoặc ngày cập nhật hồ sơ. Tile không có thời điểm hiệu lực từng khu vực được xác minh; ứng dụng không tự tạo ngày cập nhật.
 - GPS được thiết bị cung cấp. Truy vấn tìm kiếm gửi đến Photon, vùng bản đồ xem/IP được nhà cung cấp tile nhìn thấy. Không có backend thu thập GPS của ứng dụng. Theme lưu localStorage; vùng đo chỉ ở bộ nhớ và mất khi tải lại trang trừ khi đã xuất GeoJSON.
-- V1.1.0 có danh mục hành chính và ranh tỉnh tham khảo OCHA; chưa có polygon cấp xã, quy hoạch, thông tin thửa, giá đất, vệ tinh hoặc kết luận pháp lý. Không có dữ liệu giả/seed/demo trong sản phẩm.
+- V1.2.0 có danh mục hành chính, ranh tỉnh tham khảo OCHA và 14 hồ sơ quy hoạch chính thống; chưa có polygon cấp xã, lớp GIS quy hoạch, thông tin thửa, giá đất, vệ tinh hoặc kết luận pháp lý. Không có dữ liệu giả/seed/demo trong sản phẩm.
 - Đo geodesic trên mô hình cầu bằng Turf, không phải phép đo chiếu VN-2000; không tính cao độ. Chỉ tham khảo; không thay thế trích đo địa chính, diện tích trên giấy chứng nhận hay kết luận pháp lý.
 
 ## 6. Kiểm tra & build
@@ -67,7 +69,7 @@ Tạo repository trống trong tài khoản của Boss, thay URL đích thật:
 ```bash
 git init
 git add .
-git commit -m "LUPVEX V1.1.0 National Administrative Data"
+git commit -m "LUPVEX V1.2.0 Official Planning Integration"
 git branch -M main
 git remote add origin https://github.com/YOUR_ACCOUNT/YOUR_REPOSITORY.git
 git push -u origin main
@@ -83,7 +85,7 @@ Nếu repo đã có source, clone trước; sao lưu, chép source vào checkout
 Có vercel.json. Có thể dùng Netlify: Build `npm run build`, Publish `dist`; không cần backend. Tích hợp Git cho cả hai được thiết lập trong tài khoản hosting của Boss; source này chưa được push/deploy vào tài khoản nào.
 
 ## 9. Nâng cấp và quay lại
-Không cần migration. Trước khi đổi source, xuất các vùng đo cần giữ và lưu ZIP bản hiện tại. Có thể redeploy commit/bản V1.0.0 để quay lại. Không reset database vì bản này không có database.
+Không cần migration. Trước khi đổi source, xuất các vùng đo cần giữ và lưu ZIP bản hiện tại. Có thể redeploy commit/bản V1.1.0 để quay lại. Không reset database vì bản này không có database.
 
 ## 10. Lỗi thường gặp
 - Bản đồ không tải: kiểm tra Internet, bộ chặn nội dung và tileUrl/attribution. Dùng nút Thử lại; không dùng file://. Không thay bản đồ lỗi bằng ảnh minh họa.
@@ -94,14 +96,14 @@ Không cần migration. Trước khi đổi source, xuất các vùng đo cần 
 - Popup chỉ scroll bên trong; Escape hoặc Đóng để đóng.
 
 ## 11. Phiên bản sau
-V1.2.0 — Official Planning Integration: hồ sơ quy hoạch từ nguồn chính thống, số văn bản, hiệu lực và độ phủ được xác minh. Chưa tự động triển khai bản sau. Xem toàn bộ ROADMAP.md.
+V1.3.0 — Multi-Layer Planning GIS: quản lý lớp, chú giải và độ trong suốt. Chỉ hiển thị lớp quy hoạch khi có nguồn, phạm vi, hệ tọa độ và quyền sử dụng được xác minh. Chưa tự động triển khai bản sau. Xem toàn bộ ROADMAP.md.
 Để nâng cấp, gửi lại ZIP mới nhất và nêu phiên bản cần thực hiện. Không mặc định nguồn của phiên làm việc cũ còn tồn tại.
 
 ## Nhận diện chính thức
 - Tên hiển thị và prefix file xuất: `LUPVEX`.
 - Tên package và khóa cấu hình giao diện: `lupvex`, `lupvex-theme`.
-- ZIP source: `LUPVEX-V1.1.0-National-Administrative-Data.zip`.
-- Bản hiện tại V1.1.0. V1.0.0 đã bàn giao; V1.2.0 trở đi chưa triển khai.
+- ZIP source: `LUPVEX-V1.2.0-Official-Planning-Integration.zip`.
+- Bản hiện tại V1.2.0. V1.0.0–V1.1.0 đã bàn giao; V1.3.0 trở đi chưa triển khai.
 - Khi cập nhật trên cùng tên miền, lựa chọn giao diện cũ được đọc dự phòng để giữ thiết lập thiết bị.
 
 ## 12. Dùng tra cứu hành chính V1.1.0
@@ -121,7 +123,23 @@ V1.2.0 — Official Planning Integration: hồ sơ quy hoạch từ nguồn chí
 - Bản đồ ranh OCHA là tham khảo. Giảm chi tiết 0,001 độ để hiển thị; không dùng làm căn cứ đo diện tích pháp lý.
 
 ### Triển khai bản nâng cấp
-Thay source V1.0.0 bằng ZIP V1.1.0 đầy đủ, chạy `npm ci`, `npm test`, `npm run build`; push repo như bình thường. Giữ toàn bộ thư mục public/data và public/licenses. Không chỉ chép JS mà bỏ dữ liệu.
+Thay source V1.1.0 bằng ZIP V1.2.0 đầy đủ, chạy `npm ci`, `npm test`, `npm run build`; push repo như bình thường. Giữ toàn bộ thư mục public/data và public/licenses. Không chỉ chép JS mà bỏ dữ liệu.
 Không cần chạy migration mới, không cần ENV mới. Danh mục và ranh giới được phục vụ cùng ứng dụng static; bản đồ nền và tìm địa điểm vẫn cần Internet. Chưa có chế độ offline/PWA hoàn chỉnh.
 
 Phạm vi tên cũ: danh mục trước sắp xếp 01/07/2025 theo nguồn, không phải toàn bộ địa danh qua mọi thời kỳ lịch sử.
+
+## 13. Dùng hồ sơ quy hoạch V1.2.0
+1. Trên máy tính chọn **Hồ sơ quy hoạch**; trên điện thoại mở **Tìm kiếm & công cụ**, sau đó chọn cùng mục.
+2. Tìm số văn bản, tên cũ hoặc từ khóa; lọc địa phương hiện nay, quy hoạch tỉnh/đô thị. Bộ lọc nâng cao có loại hồ sơ, năm ban hành, có/chưa xác minh ngày hiệu lực và sắp xếp.
+3. Nhấn kết quả để xem cơ quan, người ký, phạm vi tại thời điểm ban hành, thời kỳ, ngày hiệu lực và nguồn kiểm chứng. Mở trang Chính phủ/PDF gốc để đọc nội dung đầy đủ.
+4. **Xem địa phương trên bản đồ** chỉ mở ranh hành chính OCHA; không thể hiện chức năng sử dụng đất. Có thể mở hồ sơ quy hoạch từ hồ sơ hành chính.
+5. **Độ phủ & nguồn dữ liệu** liệt kê đủ 34 địa phương và số hồ sơ thực tế. Địa phương trống được báo chưa tích hợp, không suy diễn chưa có quy hoạch.
+
+### Phạm vi bàn giao
+- 14 hồ sơ: Hà Nội 2, Hải Phòng 2, Đà Nẵng 3, Đồng Nai 3, TP.HCM 4 theo nhóm tra cứu hiện nay. Giữ nguyên phạm vi văn bản cũ (Bình Dương, BRVT, Bình Phước, Quảng Nam, Hải Dương...).
+- Phân biệt phê duyệt, phê duyệt điều chỉnh, kế hoạch thực hiện và chủ trương điều chỉnh. Công văn 702/TTg-QHĐP không được coi là phê duyệt quy hoạch điều chỉnh.
+- 5 hồ sơ có căn cứ ngày hiệu lực từ Công báo; 9 hồ sơ chưa xác minh nên để trống. Không lấy ngày ban hành thay ngày hiệu lực. Tất cả chưa rà soát đầy đủ tình trạng áp dụng hiện nay.
+- Kiểm tra nguồn ngày 04/12/2026: 14 trang công bố và 16 PDF đính kèm đã tải/kiểm tra header PDF, kích thước, SHA-256. Đây là kiểm tra theo đợt, không bảo đảm cập nhật liên tục hoặc hồ sơ còn hiệu lực toàn bộ.
+- Danh mục quy hoạch mới chỉ tải khi mở mục này. PDF mở trực tiếp từ Chính phủ, không đóng gói vào ZIP. Dữ liệu hành chính cũ giữ nguyên, chưa tách nhỏ.
+- Không có lớp GIS quy hoạch, truy vấn quy hoạch theo tọa độ/thửa, OCR bản đồ, kết luận pháp lý hoặc giá đất trong V1.2.0.
+- Không ENV mới, không migration, không cần tài khoản. Không tự push GitHub hoặc deploy.

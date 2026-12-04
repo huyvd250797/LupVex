@@ -7,8 +7,8 @@ Tên chính thức: LUPVEX — Land Use Planning & Valuation EXplorer. Lộ trì
 | Phiên bản | Tên phiên bản | Nội dung phát triển | Trạng thái |
 |---|---|---|---|
 | V1.0.0 | Core Map Foundation | Khung ứng dụng, bản đồ, GPS, tìm kiếm, đo đạc, responsive | Đã xây dựng và bàn giao |
-| V1.1.0 | National Administrative Data | Địa giới hành chính, tìm kiếm địa danh cũ và mới | Đã xây dựng và bàn giao bản này; chờ nghiệm thu |
-| V1.2.0 | Official Planning Integration | Tích hợp hồ sơ quy hoạch chính thống | Chưa triển khai |
+| V1.1.0 | National Administrative Data | Địa giới hành chính, tìm kiếm địa danh cũ và mới | Đã xây dựng và bàn giao |
+| V1.2.0 | Official Planning Integration | Tích hợp hồ sơ quy hoạch chính thống | Đã xây dựng và bàn giao bản này; chờ nghiệm thu |
 | V1.3.0 | Multi-Layer Planning GIS | Bản đồ nhiều lớp, chú giải, điều chỉnh độ trong suốt | Chưa triển khai |
 | V1.4.0 | Planning Time Machine | Quy hoạch theo mốc thời gian và so sánh | Chưa triển khai |
 | V1.5.0 | Parcel & Land Inspector | Số tờ, số thửa, phân tích khu đất | Chưa triển khai |
@@ -57,10 +57,20 @@ Tên chính thức: LUPVEX — Land Use Planning & Valuation EXplorer. Lộ trì
 - Nguồn, giấy phép, mốc danh mục 20/09/2026, mốc hình học 25/09/2025, ngày truy xuất 04/12/2026; không khẳng định cập nhật mọi thay đổi sau mốc dữ liệu.
 - Full roadmap có trong source và hộp thoại ứng dụng, đánh dấu bản đã bàn giao và bản chưa triển khai.
 
-## V1.2.0 — Official Planning Integration (chưa triển khai)
-- Danh mục nguồn quy hoạch chính thống theo địa phương; lưu cơ quan ban hành, số văn bản, ngày hiệu lực, phạm vi và liên kết hồ sơ gốc.
-- Tìm hồ sơ quy hoạch theo địa phương và mở tài liệu từ nguồn chính thức, với trạng thái có dữ liệu/chưa có dữ liệu rõ ràng.
-- Chỉ tích hợp lớp GIS khi có quyền sử dụng, hệ tọa độ và phạm vi xác minh; không gán lớp hành chính thành lớp quy hoạch.
-- Báo độ phủ thực tế; không tuyên bố đã phủ toàn quốc khi nguồn còn thiếu.
+## V1.2.0 — Official Planning Integration: đã xây dựng
+- 14 hồ sơ Chính phủ, 16 PDF gốc đã kiểm tra tải; danh mục chỉ tải khi mở tra cứu quy hoạch.
+- 5/34 địa phương có hồ sơ, số lượng theo nhóm tra cứu: Hà Nội 2, Hải Phòng 2, Đà Nẵng 3, Đồng Nai 3, TP.HCM 4. Không đồng nghĩa phủ toàn bộ diện tích địa phương.
+- Tìm kiếm, bộ lọc, phân trang, hồ sơ chi tiết, nguồn/PDF và hồ sơ liên quan có căn cứ.
+- 5 ngày hiệu lực có nguồn Công báo, 9 để chưa xác minh; tình trạng áp dụng hiện nay chưa rà soát đầy đủ.
+- Giữ phạm vi văn bản trước sắp xếp; không biến công văn chủ trương thành quyết định phê duyệt.
+- Chưa có GIS quy hoạch; bản đồ chỉ có ranh hành chính tham khảo. Xem PLANNING-SOURCES.md.
 
-Tiến độ bàn giao: 2/26 phiên bản (7,7% theo số phiên bản; không đại diện khối lượng công việc), còn 24 phiên bản chưa triển khai.
+## V1.3.0 — Multi-Layer Planning GIS: đề xuất tiếp theo, chưa triển khai
+- Danh sách lớp theo nhóm nền/hành chính/quy hoạch, bật tắt, thứ tự lớp, điều chỉnh độ trong suốt và chú giải theo ký hiệu nguồn.
+- Mỗi lớp có nguồn, thời điểm, phạm vi, CRS, quyền sử dụng, liên kết văn bản và trạng thái tải rõ ràng.
+- Khảo sát nguồn chính thống cung cấp WMS/WMTS/GeoJSON hoặc raster có tọa độ và được phép dùng; chỉ bật lớp đã kiểm chứng. Chưa có nguồn đủ điều kiện thì báo chưa tích hợp.
+- Tách lớp hành chính khỏi quy hoạch; không tô màu giả quy hoạch và không tự georeference PDF để khẳng định ranh pháp lý.
+- Tối ưu thao tác desktop/mobile, kiểm tra CRS/extent, attribution, lỗi dịch vụ và giới hạn zoom.
+- Chưa bao gồm so sánh thời gian (V1.4.0), phân tích thửa (V1.5.0) hoặc mở rộng toàn quốc (V2.0.0).
+
+Tiến độ bàn giao: **3/26 phiên bản (11,5% theo số phiên bản; không đại diện khối lượng công việc), còn 23 phiên bản chưa triển khai**.

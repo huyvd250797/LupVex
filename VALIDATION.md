@@ -1,26 +1,28 @@
-# LUPVEX V1.1.0 — National Administrative Data: kiểm tra phát hành
+# LUPVEX V1.2.0 — Official Planning Integration: kiểm tra phát hành
 
-Ngày 04/12/2026. Nâng cấp từ đúng ZIP LUPVEX V1.0.0 Boss đính kèm. Node 24.22.3, npm 11.19.1.
+Ngày 04/12/2026. Nâng cấp từ ZIP LUPVEX-V1.1.0-National-Administrative-Data(1).zip Boss đính kèm. Node 24.22.3, npm 11.19.1.
 
 | Hạng mục | Kết quả thực tế |
 |---|---|
-| Unit/data tests | 13/13 đạt: 8 kiểm tra hành chính/hình học + 5 kiểm tra đo đạc cũ |
+| Unit/data tests | 21/21 đạt: giữ 13 kiểm tra đo đạc/hành chính, thêm 8 kiểm tra quy hoạch |
 | Production build | `npm run build` thành công |
-| Dữ liệu danh mục | 34 mã tỉnh duy nhất, 3.321 mã xã duy nhất, 10.618 quan hệ, 63 tên tỉnh trước sắp xếp; kiểm tra số lượng theo tỉnh và đích liên kết, không tự điền trường thiếu |
-| Ranh giới | 34 feature OCHA, join đủ 34 mã tỉnh, polygon ring khép kín, tọa độ hợp lệ; Shapely kiểm tra topology sau giảm chi tiết |
-| Search desktop | Tìm không dấu Cống Vị hiển thị nhiều đích Giảng Võ/Ngọc Hà, phạm vi một phần/phần còn lại, source và mã đúng tập nguồn |
-| Provincial alias | Tìm Bình Dương với bộ lọc cấp tỉnh trả một đích TP.HCM; xem hồ sơ và zoom đúng ranh tỉnh |
-| Filter & pagination | Unit test lọc tỉnh/cấp/mốc, tìm mã có 0 đầu, tên trùng ở nhiều tỉnh và phân trang không lặp |
-| V1.0.0 regression browser | Đo khoảng cách với ranh tỉnh bật vẫn thêm được 2 điểm, có kết quả và nút xuất; kiểm tra tính toán địa lý cũ vẫn đạt |
-| Mobile | Xem khung iframe 390×844: mở/đóng sheet, tìm Bến Nghé, mở hồ sơ Sài Gòn, đọc nguồn, nút Đóng trái/Xem tỉnh phải, chuyển đến bản đồ và tự ẩn sheet |
-| Full roadmap | Browser hiển thị đủ 26 phiên bản; V1.0.0 và V1.1.0 đánh dấu bàn giao, V1.2.0–V4.0.0 chưa triển khai |
-| Browser error log | Trong phần log xem được chỉ thấy lỗi tiện ích trình duyệt; không thấy lỗi source LUPVEX ở các luồng đã thử |
-| ZIP | Kiểm tra CRC, đủ source/dataset/licenses/lockfile/tài liệu, không có node_modules/dist/secret |
-| Database | Không dùng database; không có migration mới |
-| GitHub/Vercel | Chưa push/deploy vào tài khoản Boss; giữ cấu hình Vercel trong ZIP |
+| Nguồn | 14 trang công bố Chính phủ được đọc/đối chiếu; 16 PDF tải thành công, kiểm tra header/kích thước/SHA-256; không đóng gói PDF |
+| Ngày hiệu lực | 5 căn cứ Công báo; 9 chưa xác minh để null, không lấy ngày ban hành thay thế |
+| Độ phủ | Tính từ bản ghi: 14 hồ sơ, 5/34 địa phương, 0 lớp GIS quy hoạch; bộ chọn gọn khớp 34 mã/tên bộ dữ liệu hành chính |
+| Tìm kiếm desktop | Tìm không dấu binh duong + TP.HCM trả đúng 790/QĐ-TTg, giữ phạm vi Bình Dương trước sắp xếp |
+| Hồ sơ desktop | Hiển thị cơ quan/người ký/ngày/phạm vi/tài liệu gốc; hồ sơ 702 có cảnh báo chủ trương, ngày hiệu lực chưa xác minh và liên kết 586 |
+| Địa phương trống | Cao Bằng báo chưa tích hợp, không kết luận địa phương không có quy hoạch; có link cổng Bộ Xây dựng |
+| Bảng độ phủ | Đủ 34 địa phương, số hồ sơ 2/2/3/3/4 ở 5 nơi, còn lại chưa tích hợp |
+| Mobile | Iframe 390×844: mở sheet, hồ sơ hành chính Hà Nội → hồ sơ quy hoạch lọc đúng 2 kết quả; mở 1569 có nguồn hiệu lực Công báo, footer đọc được; xem địa phương tự ẩn sheet và báo ranh hành chính tham khảo |
+| Roadmap | Browser hiển thị đủ 26 phiên bản, V1.0–V1.2 đã bàn giao, V1.3–V4.0 chưa triển khai |
+| Regression | Giữ nguyên 13 kiểm tra cũ và bộ dữ liệu hành chính/ranh tỉnh; không thay engine đo đạc/GPS |
+| ZIP | CRC và danh mục file đã kiểm tra; đủ source, dữ liệu, giấy phép, lockfile, tài liệu; không node_modules/dist/PDF nghiên cứu/trang QA |
+| Database / ENV | Không migration hoặc ENV mới |
+| GitHub / Vercel | Chưa push/deploy vào tài khoản Boss; cấu hình Vercel giữ trong ZIP |
 
-## Giới hạn xác minh còn lại
-- Chưa thử GPS phần cứng trên điện thoại thật, mọi trình duyệt hoặc mọi trạng thái mất mạng. Không có kiểm thử thiết bị thật để khẳng định cảm ứng/GPS hoàn hảo.
-- Không tuyên bố đối chiếu pháp lý đầy đủ 3.321 đơn vị và 10.618 quan hệ. Chi tiết nguồn, trường thiếu, lỗi tải một số nghị quyết và mốc dữ liệu ở DATA-SOURCES.md.
-- Không có polygon cấp xã. OCHA là ranh giới tham khảo cấp tỉnh theo mốc nguồn, không phải bản đồ địa chính.
-- Không khẳng định cập nhật mọi văn bản sau 20/09/2026.
+## Giới hạn xác minh
+- Kiểm tra mobile là khung hiển thị 390px trong browser, chưa phải thiết bị cảm ứng/GPS thật. Chưa thử lại GPS phần cứng hay mọi trạng thái mạng/trình duyệt.
+- 21 kiểm tra là logic/data cục bộ; không phải kiểm thử trực tuyến xác nhận pháp lý. Bộ lọc kết hợp và sắp xếp kiểm tra qua unit tests, không khẳng định mọi tổ hợp UI đã thử thủ công.
+- Không rà soát đầy đủ mọi văn bản sửa đổi/thay thế hoặc xác nhận văn bản hiện áp dụng toàn bộ. Nguồn kiểm tra theo đợt ngày 04/12/2026, không đồng bộ liên tục.
+- Không có polygon cấp xã, quy hoạch hoặc thửa đất. OCHA là ranh tham khảo theo mốc riêng. Các giới hạn nguồn hành chính V1.1.0 tiếp tục áp dụng ở DATA-SOURCES.md.
+- Không khẳng định toàn bộ 3.321 đơn vị và 10.618 quan hệ đã đối chiếu pháp lý; không khẳng định bộ văn bản mới nhất/toàn quốc.

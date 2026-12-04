@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "release": "1.2.0",
+    "reviewedAt": "2026-12-04",
+    "coverageKind": "curated-document-catalogue",
+    "recordCount": 14,
+    "coveredProvinceCodes": [
+      "01",
+      "31",
+      "48",
+      "75",
+      "79"
+    ],
+    "totalProvinceCount": 34,
+    "planningGISCount": 0,
+    "coverageNote": "Độ phủ đếm địa phương có ít nhất một hồ sơ đã tích hợp, không phải tỷ lệ diện tích hoặc thửa đất có quy hoạch.",
+    "legalStatusNote": "Không mặc định văn bản còn hiệu lực toàn bộ chỉ vì có trên cổng công bố.",
+    "sources": [
+      {
+        "id": "government",
+        "name": "Cổng văn bản Chính phủ",
+        "url": "https://vanban.chinhphu.vn/"
+      },
+      {
+        "id": "moc",
+        "name": "Cổng thông tin quy hoạch xây dựng và quy hoạch đô thị Việt Nam — Bộ Xây dựng",
+        "url": "https://quyhoach.xaydung.gov.vn/vn/pages/trangchu.aspx"
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "hn-provincial-1569",
+      "provinceCode": "01",
+      "sourceArea": "Hà Nội",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=211993",
+      "sourceHtmlSHA256": "64ba2b628abb2466a15ca58e484bd1610754129756db47aa6079b5257d0cec30",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1569/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch Thủ đô Hà Nội thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2024-12-12",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Phạm Minh Chính",
+      "documentType": "Quyết định",
+      "effectiveDate": "2024-12-12",
+      "effectiveEvidence": {
+        "kind": "official-gazette-metadata",
+        "text": "Ban hành: 12/12/2024 - Hiệu lực: 12/12/2024",
+        "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1569-qd-ttg-43514/53457.htm",
+        "sourceHtmlSHA256": "f09dd0df2d9a1cf75dbf3fe411d3b56099c4787c3454d4e48240d5f0d1ace756"
+      },
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/1569-ttg-1.signed.pdf",
+          "label": "1569-ttg-1.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 3048832,
+          "sha256": "e9ed8620b9be3ba824d701f81965baf2976a8daab498e4c0dbed591fb9017050"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/pl-1569.pdf",
+          "label": "pl-1569.pdf",
+          "role": "attachment",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 3116576,
+          "sha256": "a88888e73a4680440bf0d355b496c5bcba665f23466ae883b40c0745db3b6071"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "hn-urban-1668",
+      "provinceCode": "01",
+      "sourceArea": "Hà Nội",
+      "planningLevel": "urban",
+      "documentStage": "adjustment",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=212179",
+      "sourceHtmlSHA256": "77a46385b93a2fe192159c49a18752a7903e0398aad22830ddec1de89491a79e",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1668/QĐ-TTg",
+      "title": "Phê duyệt Điều chỉnh Quy hoạch chung Thủ đô Hà Nội đến năm 2045, tầm nhìn đến năm 2065",
+      "issuedDate": "2024-12-27",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/1668-ttg.signed.pdf",
+          "label": "1668-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 2347805,
+          "sha256": "0547eaad896b9ddf05d455ca84a5d1c75bd0b6c6e86917e93b40ac1cba8d2056"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "Đến năm 2045 · tầm nhìn 2065"
+    },
+    {
+      "id": "hcm-provincial-1711",
+      "provinceCode": "79",
+      "sourceArea": "Thành phố Hồ Chí Minh (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=212234",
+      "sourceHtmlSHA256": "cf18dacaf699a770c8284a8cefab3e38667fcf6e1466985cf6b068f31e572c14",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1711/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch Thành phố Hồ Chí Minh thời kỳ 2021-2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2024-12-31",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Phạm Minh Chính",
+      "documentType": "Quyết định",
+      "effectiveDate": "2024-12-31",
+      "effectiveEvidence": {
+        "kind": "official-gazette-metadata",
+        "text": "Ban hành: 31/12/2024 - Hiệu lực: 31/12/2024",
+        "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1711-qd-ttg-43820/54205.htm",
+        "sourceHtmlSHA256": "c3ef5a675688de1681b10d1d0ad4768863819b634d6118baaeeee7535f34067c"
+      },
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/1711-ttg.signed.pdf",
+          "label": "1711-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 5122308,
+          "sha256": "19f6e8119859c1ae412c7c8215520d2c36d281715873e6823eb35054ae4f2d99"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "hcm-urban-1125",
+      "provinceCode": "79",
+      "sourceArea": "Thành phố Hồ Chí Minh (trước sắp xếp 2025)",
+      "planningLevel": "urban",
+      "documentStage": "adjustment",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=213900",
+      "sourceHtmlSHA256": "7b8e08ecd4772792062c37227480b71180220e3ed150c4d24c5e585c134493f2",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1125/QĐ-TTg",
+      "title": "Phê duyệt Đồ án điều chỉnh quy hoạch chung Thành phố Hồ Chí Minh đến năm 2040, tầm nhìn đến năm 2060",
+      "issuedDate": "2025-06-11",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/1125-ttg.signed.pdf",
+          "label": "1125-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 2410441,
+          "sha256": "047cde340122bb41070fe735aeb384163fdd35e5b236e90c1c09e2483e93b5c4"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "Đến năm 2040 · tầm nhìn 2060"
+    },
+    {
+      "id": "bd-provincial-790",
+      "provinceCode": "79",
+      "sourceArea": "Bình Dương (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=210846",
+      "sourceHtmlSHA256": "1697b89261653ae377d6b6fa50f86e42c5345fc77bba7b7dcec18de6ee3c1e73",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "790/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch tỉnh Bình Dương thời kỳ 2021-2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2024-08-03",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": "2024-08-03",
+      "effectiveEvidence": {
+        "kind": "official-gazette-metadata",
+        "text": "Ban hành: 03/08/2024 - Hiệu lực: 03/08/2024",
+        "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-790-qd-ttg-42530/51363.htm",
+        "sourceHtmlSHA256": "f33a4d0469187b45f2f2a5a5017a00d245ac35823995231a7b137d7e67aee879"
+      },
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/790-ttg.signed.pdf",
+          "label": "790-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 4422509,
+          "sha256": "fb9c8eb5c18edc7f7699ad25c88a4b8cdcc13795d953fd2673113f2d83219791"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "brvt-provincial-1629",
+      "provinceCode": "79",
+      "sourceArea": "Bà Rịa - Vũng Tàu (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=209225",
+      "sourceHtmlSHA256": "43121246d63a3c1c2f9672b837f49ad65edf5b75d89d3dbdeea6075419ef172c",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1629/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch tỉnh Bà Rịa - Vũng Tàu thời kỳ 2021-2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2023-12-16",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/1629-ttg.signed.pdf",
+          "label": "1629-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 4251694,
+          "sha256": "eb970e83b723789c391731297e2099038cd9641d300c1bb8f3d6d326137d677f"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/750-qhdp.signed.pdf",
+          "label": "750-qhdp.signed.pdf",
+          "role": "attachment",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 144438,
+          "sha256": "452cf6ebf68cb95152f42d2d5cca5bcd787d8c148522a234ddd238b58235a54e"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "dn-provincial-586",
+      "provinceCode": "75",
+      "sourceArea": "Đồng Nai (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=210547",
+      "sourceHtmlSHA256": "2c451ef6115ad07d27d0d006751e9a19f95b8aeee2c46b6313ff628cece3d3ff",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "586/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch tỉnh Đồng Nai thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2024-07-03",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": "2024-07-03",
+      "effectiveEvidence": {
+        "kind": "official-gazette-metadata",
+        "text": "Ban hành: 03/07/2024 - Hiệu lực: 03/07/2024",
+        "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-586-qd-ttg-42242/50808.htm",
+        "sourceHtmlSHA256": "936b8185c1d6cd8244b426b1010088e108734f0f39da9104cc69e410f9b10487"
+      },
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/586-ttg.signed.pdf",
+          "label": "586-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 4652518,
+          "sha256": "324641237344251dc5a243e0b38ce2e8421a1b59af99978e3c4f33752b842e0f"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "bp-provincial-1489",
+      "provinceCode": "75",
+      "sourceArea": "Bình Phước (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=209049",
+      "sourceHtmlSHA256": "c66aafdd7ac384905b81e641578b3223c1156fa93b3790d505a2f961080125db",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1489/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch tỉnh Bình Phước thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2023-11-24",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/11/1489-ttg.signed.pdf",
+          "label": "1489-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 2832639,
+          "sha256": "e844c723751bbce1361bc00e9591b9c537d93ca5f774e3e06a6efff78c25e302"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "dn-orientation-702",
+      "provinceCode": "75",
+      "sourceArea": "Đồng Nai (phạm vi theo văn bản ban hành năm 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "orientation",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=214055",
+      "sourceHtmlSHA256": "350b540d1e1ca267a9835479048b2f8bcc5737d121eea2d80902c119917c1d79",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "702/TTg-QHĐP",
+      "title": "V/v chủ trương điều chỉnh Quy hoạch tỉnh Đồng Nai",
+      "issuedDate": "2025-06-20",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Nguyễn Chí Dũng",
+      "documentType": "Công văn",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/702-ttg.signed.pdf",
+          "label": "702-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 157311,
+          "sha256": "d5ed2aaafa70da0040f1b7f14f9d3c2c150be73adc2ede7b32a279dbb53f746e"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "Xem văn bản gốc"
+    },
+    {
+      "id": "danang-provincial-1287",
+      "provinceCode": "48",
+      "sourceArea": "Đà Nẵng (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=208885",
+      "sourceHtmlSHA256": "91eedc02f1ae68a119eceab75da019b3a3e04ce07331eace34c5797b23d7fed4",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1287/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch thành phố Đà Nẵng thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2023-11-02",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/11/1287-ttg.signed.pdf",
+          "label": "1287-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 4542096,
+          "sha256": "fc3f16e9b6ab60df38185c6171ede77b8e3c2adcb99df53a914b4e9f76b593f4"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "qn-provincial-72",
+      "provinceCode": "48",
+      "sourceArea": "Quảng Nam (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=209543",
+      "sourceHtmlSHA256": "e951329c1cc44dc55d7f3ea1fc24f3c75abeff60f3c860f3ecf3dad89007f1eb",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "72/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch tỉnh Quảng Nam thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2024-01-17",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": "2024-01-17",
+      "effectiveEvidence": {
+        "kind": "official-gazette-metadata",
+        "text": "Ban hành: 17/01/2024 - Hiệu lực: 17/01/2024",
+        "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-72-qd-ttg-41132/48571.htm",
+        "sourceHtmlSHA256": "2b430aebb050eaf920b273365aaa0964ae69e60d3aab931f3af4b936faed579b"
+      },
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/72-ttg.signed.pdf",
+          "label": "72-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 4060145,
+          "sha256": "28a81cfa05b59172627c0121e21cded0413cd6c138834418ba13833b26b39152"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "danang-implementation-95",
+      "provinceCode": "48",
+      "sourceArea": "Đà Nẵng (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "implementation",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=212451",
+      "sourceHtmlSHA256": "dbebcd133ab5543e9299624b01c2264d32895c0148b9ac7dc1899a5f3607427e",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "95/QĐ-TTg",
+      "title": "Ban hành Kế hoạch thực hiện Quy hoạch thành phố Đà Nẵng thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2025-01-14",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/95-ttg.signed.pdf",
+          "label": "95-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 1295382,
+          "sha256": "8c18ffcb5c1182f24cd415772f7bfeb661467fece41fda0e86f58f594561e454"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "hp-provincial-1516",
+      "provinceCode": "31",
+      "sourceArea": "Hải Phòng (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=209078",
+      "sourceHtmlSHA256": "4bb6c5ebad42417a1d87f5b4fd6d012a156cab886e7c85ef43bb0757a57371e1",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1516/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch thành phố Hải Phòng thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2023-12-02",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/1516-ttg.signed.pdf",
+          "label": "1516-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 3559063,
+          "sha256": "15839a379ecf56b546a329bbf1dc4b70efa8782a224cd9a624f97ea4e123bf8c"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    },
+    {
+      "id": "hd-provincial-1639",
+      "provinceCode": "31",
+      "sourceArea": "Hải Dương (trước sắp xếp 2025)",
+      "planningLevel": "provincial",
+      "documentStage": "approval",
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=209259",
+      "sourceHtmlSHA256": "98e593164e88b3392ceae67eb66af3994fe076388f6bbab673619d7e2d6fc97e",
+      "sourceRetrievedAt": "2026-12-04",
+      "number": "1639/QĐ-TTg",
+      "title": "Phê duyệt Quy hoạch tỉnh Hải Dương thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "issuedDate": "2023-12-19",
+      "issuer": "Thủ tướng Chính phủ",
+      "signer": "Trần Hồng Hà",
+      "documentType": "Quyết định",
+      "effectiveDate": null,
+      "effectiveEvidence": null,
+      "legalReviewStatus": "not-fully-reviewed",
+      "legalReviewNote": "Đã kiểm tra nguồn và thông tin ban hành; chưa rà soát đầy đủ văn bản sửa đổi, thay thế hoặc tình trạng áp dụng hiện nay.",
+      "scopeBasis": "issuance-boundary",
+      "scopeNote": "Phạm vi theo địa giới và nội dung văn bản tại thời điểm ban hành. Liên kết với địa phương hiện nay chỉ phục vụ tra cứu, không mở rộng phạm vi pháp lý.",
+      "attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/1639-ttg.signed.pdf",
+          "label": "1639-ttg.signed.pdf",
+          "role": "decision",
+          "checkedAt": "2026-12-04",
+          "checkStatus": "verified-pdf",
+          "httpStatus": 200,
+          "sizeBytes": 4170100,
+          "sha256": "bb0326cf97da49ba3c8c4d932767eb06feb7eaf457adcbb42446ef771ff98484"
+        }
+      ],
+      "planningGeometry": null,
+      "periodLabel": "2021–2030 · tầm nhìn 2050"
+    }
+  ],
+  "relations": [
+    {
+      "from": "dn-orientation-702",
+      "to": "dn-provincial-586",
+      "relation": "related",
+      "note": "Công văn chủ trương điều chỉnh; không phải quyết định phê duyệt quy hoạch điều chỉnh."
+    },
+    {
+      "from": "danang-implementation-95",
+      "to": "danang-provincial-1287",
+      "relation": "implementation",
+      "note": "Kế hoạch thực hiện quy hoạch; không đồng nhất với đồ án mới hoặc lớp GIS."
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Nguồn dữ liệu LUPVEX V1.1.0
+# Nguồn dữ liệu LUPVEX V1.2.0
 
 Không dùng dữ liệu giả, seed hay câu trả lời AI làm danh mục. Các lớp có nguồn và mốc khác nhau, không được suy diễn thành dữ liệu pháp lý mới nhất.
 
@@ -54,3 +54,6 @@ npm run build
 ```
 
 SHA-256 tệp danh mục và GeoJSON gốc ở public/data/provenance.json; lưu/đối chiếu trước khi thay snapshot. Không tự đổi mốc hiệu lực khi chỉ tải lại cùng nguồn. Muốn cập nhật snapshot phải đọc văn bản thay đổi, cập nhật provenance, kiểm tra quan hệ và chạy lại kiểm tra.
+
+## Hồ sơ quy hoạch V1.2.0
+Xem [PLANNING-SOURCES.md](PLANNING-SOURCES.md) cho toàn bộ 14 văn bản, nguồn Công báo, 16 PDF đã kiểm tra và giới hạn độ phủ 5/34 địa phương. Bộ dữ liệu hành chính và ranh OCHA của V1.1.0 giữ nguyên; không được dùng làm lớp quy hoạch.
